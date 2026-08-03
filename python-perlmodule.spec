@@ -6,7 +6,7 @@
 Summary:	Perl for python - use perl code in python
 Name:		python-perlmodule
 Version:	1.0.1d
-Release:	26
+Release:	27
 License:	Artistic
 Group:		Development/Python
 Url:		https://search.cpan.org/dist/%{oname}/
@@ -39,16 +39,16 @@ gets its own separate perl interpreter.
 
 %prep
 %setup -qn %{oname}-%{version}
-%patch1 -p1 -b .improved~
-%patch2 -p1 -b .makefixes~
-%patch3 -p1 -b .fixtests~
-%patch4 -p1 -b .python2.5~
-%patch5 -p0 -b .oldpython~
-%patch6 -p0 -b .fixsetup~
-%patch7 -p1 -b .newperl~
-%patch8 -p1 -b .format_warnings~
-%patch9 -p1 -b .libdl~
-%patch10 -p1 -b .py_link~
+%patch -P 1 -p1 -b .improved~
+%patch -P 2 -p1 -b .makefixes~
+%patch -P 3 -p1 -b .fixtests~
+%patch -P 4 -p1 -b .python2.5~
+%patch -P 5 -p0 -b .oldpython~
+%patch -P 6 -p0 -b .fixsetup~
+%patch -P 7 -p1 -b .newperl~
+%patch -P 8 -p1 -b .format_warnings~
+%patch -P 9 -p1 -b .libdl~
+%patch -P 10 -p1 -b .py_link~
 
 %build
 %if !%{with multi_perl}
