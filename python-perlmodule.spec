@@ -6,7 +6,7 @@
 Summary:	Perl for python - use perl code in python
 Name:		python-perlmodule
 Version:	1.0.1d
-Release:	27
+Release:	28
 License:	Artistic
 Group:		Development/Python
 Url:		https://search.cpan.org/dist/%{oname}/
@@ -51,6 +51,7 @@ gets its own separate perl interpreter.
 %patch -P 10 -p1 -b .py_link~
 
 %build
+export CFLAGS="%{optflags} -std=gnu17 -Wno-implicit-function-declaration -Wno-int-conversion -Wno-incompatible-pointer-types"
 %if !%{with multi_perl}
 rm -f MULTI_PERL
 %else
