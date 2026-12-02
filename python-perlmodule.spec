@@ -6,10 +6,10 @@
 Summary:	Perl for python - use perl code in python
 Name:		python-perlmodule
 Version:	1.0.1d
-Release:	28
+Release:	29
 License:	Artistic
 Group:		Development/Python
-Url:		https://search.cpan.org/dist/%{oname}/
+Url:		https://metacpan.org/dist/pyperl
 Source0:	%{oname}-%{version}.tar.lzma
 Patch1:		pyperl-1.0.1d-improved-setup.py
 Patch2:		pyperl-1.0.1d-makefile.pl-fixes.patch
